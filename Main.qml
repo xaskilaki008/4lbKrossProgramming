@@ -1,5 +1,5 @@
-import QtQuick 2.0
-import "core"
+import QtQuick 2.15
+
 Rectangle {
     width: 303
     height: 423
@@ -73,7 +73,7 @@ Rectangle {
             {
                 if (wasPlusPressed)
                 {
-                    if (outputEdit.text != "")
+                    if (outputEdit.text !== "")
                     {
                         sum = outputEdit.text * 1 + sum;
                         if ((sum + '').length <= maxLen)

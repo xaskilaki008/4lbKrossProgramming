@@ -16,7 +16,10 @@ qt_add_qml_module(appMyFirstQmlApp
     URI MyFirstQmlApp
     QML_FILES
         Main.qml
+        Button.qml
         RESOURCES cat.jpg
+        RESOURCES core.qrc
+
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
