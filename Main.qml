@@ -1,8 +1,14 @@
 import QtQuick 2.15
 
-Rectangle {
+Window {
     width: 303
     height: 423
+    visible: true
+    title: "My first QML app"
+
+    Rectangle {
+        anchors.fill: parent
+
     //флаг, определяющий была ли нажата клавиша "+"
     property bool wasPlusPressed : false
     //флаг, сигнализирующий о том, что при след. вводе необходимо очистить поле ввода
@@ -266,4 +272,5 @@ Rectangle {
             font.bold: true
             font.pixelSize: 30
         }
+}
 }
